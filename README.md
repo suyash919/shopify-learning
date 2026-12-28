@@ -5,4 +5,4 @@ Senior Shopify Developer | UI Developer
 
 Git Setup Done
 
-Day 2: Branches
+Day 2: Branches New
